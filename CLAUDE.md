@@ -70,3 +70,5 @@ Round33 (BA1–BD2: three research sub-rounds and an applications stage, eight i
 ## Foreign agent configuration
 
 This repository ships `.codex/skills/` (Codex-format skills). Reply `/import` to scan and list what is importable, then `/import --yes=<digest>` to apply it; or run `claude import` from a terminal if `/import` is unavailable here.
+
+@AGENTS.md

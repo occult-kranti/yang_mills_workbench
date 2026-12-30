@@ -41,3 +41,22 @@ The user explicitly requested no subagents and completion of the active T2 loop 
 The 2026-09-21 instruction authorized two more loops, U1/U2, while preserving no subagents. Both are complete: U1 limited for the endpoint, U2 accepted within scope under same-author critical self-review. Round23 is six of ten. Read the updated handoff and roadmap; V/W are planned only and no next-loop contract exists. A new user instruction is required to execute further loops.
 
 Use the installed Newton analysis/synthesis and Tesla mechanism/resonance skills throughout this project, with the prospective guide at `.codex/skills/qeg-research-advisor/references/newton-tesla-project-method.md`. Historical first-use snapshots are in `research/round23/methods/u-v1/`. Mathematics, physics, alchemy, theology and esoteric associations may motivate questions; source provenance and independently justified modern mathematics determine claims. Never recast a same-author role pass as independent review or historical-person endorsement.
+
+<!-- safe-sync:start -->
+## Saving work to GitHub: every change, every time
+
+Before you end a turn in which you changed anything here, run:
+
+```sh
+python3 .github/sync/save.py "what changed, in a few words"
+```
+
+It checks for passwords, keys and user data, commits, brings in newer work, and pushes. Then act on what it prints:
+
+- **Saved**: done.
+- **BLOCKED**: take the value or file out and use an environment variable's name instead. Never switch the check off or go round it with a plain `git push`. For a false alarm only, add the id it shows to `allow` in `.github/sync/config.json` with a reason, and tell the owner.
+- **CONFLICT**: someone else changed the same lines. Your work is safe on the `conflict/` branch it names. Merge by hand, keep both sides' changes, save again, and tell the owner.
+- **NOT PUSHED YET**: run `python3 .github/sync/save.py --push` again before you finish.
+
+Never force-push, rewrite pushed commits, or delete a branch. Never commit passwords, keys, `.env` files, database contents or user data: list only the names of the keys that are needed.
+<!-- safe-sync:end -->
